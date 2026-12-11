@@ -1,7 +1,7 @@
 # California Wildfire Risk and Optimal Mitigation Allocation
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
-![Tests](https://img.shields.io/badge/tests-49%20passed-brightgreen)
+[![Research Validation](https://github.com/DPoussard/california-wildfire-risk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/DPoussard/california-wildfire-risk/actions/workflows/tests.yml)
 ![Optimization](https://img.shields.io/badge/Optimization-CVaR-orange)
 ![Solver](https://img.shields.io/badge/Solver-HiGHS-blue)
 
