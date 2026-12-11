@@ -1,0 +1,14 @@
+# Consistent line endings across Windows, Linux and macOS
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.ini text eol=lf
+
+# Binary research artifacts
+*.png binary
+*.pdf binary
+*.xlsx binary

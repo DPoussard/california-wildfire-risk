@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Credentials
+.env
+.env.*
+*.lic
+gurobi.env
+
+# Temporary research validation outputs
+outputs/check_*/
+outputs/alternative_budget/
+outputs/cvar95/
+outputs/unweighted/
